@@ -1,0 +1,20 @@
+{
+  "histogram": {
+    "mean_error_m": 272.32219672385895,
+    "median_error_m": 286.4355717724206,
+    "recall@5m": 0.0,
+    "recall@25m": 0.0
+  },
+  "spatial_histogram": {
+    "mean_error_m": 248.96994713926506,
+    "median_error_m": 249.58749952452342,
+    "recall@5m": 0.0,
+    "recall@25m": 0.03333333333333333
+  },
+  "combined": {
+    "mean_error_m": 248.96994713926506,
+    "median_error_m": 249.58749952452342,
+    "recall@5m": 0.0,
+    "recall@25m": 0.03333333333333333
+  }
+}

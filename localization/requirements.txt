@@ -1,0 +1,12 @@
+# Зафиксированные совместимые версии (NumPy 1.x + PyTorch 2.3)
+numpy>=1.24.0,<2.0          # NumPy 2.x несовместим с PyTorch <=2.3
+opencv-python>=4.8.0,<4.10  # 4.10+ требует NumPy 2.x
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.30.0
+matplotlib>=3.7.0
+scipy>=1.10.0
+Pillow>=10.0.0
+tqdm>=4.65.0
+faiss-cpu>=1.7.4
+pyproj>=3.6.0

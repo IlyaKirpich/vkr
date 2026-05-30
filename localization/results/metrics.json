@@ -1,0 +1,12 @@
+{
+  "mean_error_m": 248.96994713926506,
+  "median_error_m": 249.58749952452342,
+  "rmse_m": 275.8599812568097,
+  "recall@1m": 0.0,
+  "recall@5m": 0.0,
+  "recall@25m": 0.03333333333333333,
+  "recall@100m": 0.1,
+  "n_queries": 30,
+  "feature_type": "combined",
+  "feature_dim": 327
+}
